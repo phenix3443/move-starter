@@ -1,0 +1,15 @@
+{
+  "title": "move-starter",
+  "description": "Starter repository; it currently contains only a README and the MIT license.",
+  "navigation": {
+    "License": "#license",
+    "Issues": "https://github.com/phenix3443/move-starter/issues"
+  },
+  "badges": [
+    {
+      "label": "License: MIT",
+      "url": "https://github.com/phenix3443/move-starter/blob/main/LICENSE",
+      "image": "https://img.shields.io/github/license/phenix3443/move-starter"
+    }
+  ]
+}
